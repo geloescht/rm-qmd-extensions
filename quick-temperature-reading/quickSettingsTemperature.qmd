@@ -56,6 +56,7 @@ AFFECT [[12542166428983872557]]
                         /* reassign temperature every time quick settings are opened, because X.temperature() is not a a binding*/
                         ~&5972376&~(~&6504095402&~ == ~&"13710581283192580798&~) {
                             try {
+                                ~&233724020023100&~.~&197092075&~("[quick-temperature-reading] Extending quicksettings width, to have enough space for quicksettings-clock as well", clocks.~&214646099849&~)
                                 ~&233718721544006&~.~&214646099849&~ = ~&233718721544006&~.~&214646099849&~ + 60;
                             } catch(e) {
                                 ~&233724020023100&~.~&197092075&~("[quick-temperature-reading] quicksettings-clock not installed");

@@ -24,5 +24,6 @@ Additional extensions and software versions will be added over time.
 <!-- compat:begin -->
 | Firmware version | Supported extensions |
 | ---------------- | :-----------------------: |
+| 3.24             | [quick-temperature-reading](../../tree/3.24/quick-temperature-reading/) |
 | 3.26             | [quick-temperature-reading](../../tree/3.26/quick-temperature-reading/) |
 <!-- compat:end -->

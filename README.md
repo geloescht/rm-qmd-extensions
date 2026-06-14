@@ -22,7 +22,7 @@ Adds the current temperature in degrees Celcius, as determined by the sensor und
 Additional extensions and software versions will be added over time.
 
 <!-- compat:begin -->
-| Firmware version | Extensions |
+| Firmware version | Supported extensions |
 | ---------------- | :-----------------------: |
-| 3.26             |  |
+| 3.26             | [quick-temperature-reading](../../tree/3.26/quick-temperature-reading/) |
 <!-- compat:end -->
